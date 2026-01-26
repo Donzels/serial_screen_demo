@@ -1,0 +1,27 @@
+<Resource>
+    <pages>
+        <page name="Screen0" id="0" />
+        <page name="Screen1" id="1" />
+        <page name="Screen2" id="2" />
+        <page name="Screen3" id="3" />
+        <page name="Screen4" id="4" />
+        <page name="Screen5" id="5" />
+        <page name="Screen6" id="6" />
+        <page name="Screen7" id="7" />
+        <page name="Screen8" id="8" />
+    </pages>
+    <images>
+        <image id="0" url="d:\item\7_screen\code\serial_screen_demo\dachai_visualtft_proj\images\背景图片.png" effect_width="1024" effect_height="600" />
+        <image id="1" url="d:\item\7_screen\code\serial_screen_demo\dachai_visualtft_proj\images\开关关.png" effect_width="59" effect_height="31" />
+        <image id="2" url="d:\item\7_screen\code\serial_screen_demo\dachai_visualtft_proj\images\开关开.png" effect_width="59" effect_height="31" />
+        <image id="3" url="d:\item\7_screen\code\serial_screen_demo\dachai_visualtft_proj\images\配置.png" effect_width="26" effect_height="26" />
+        <image id="4" url="d:\item\7_screen\code\serial_screen_demo\dachai_visualtft_proj\images\背景图片1.png" effect_width="1024" effect_height="600" />
+        <image id="5" url="d:\item\7_screen\code\serial_screen_demo\dachai_visualtft_proj\images\返回.png" effect_width="120" effect_height="72" />
+        <image id="6" url="d:\item\7_screen\code\serial_screen_demo\dachai_visualtft_proj\images\背景.png" effect_width="1024" effect_height="600" />
+        <image id="7" url="d:\item\7_screen\code\serial_screen_demo\dachai_visualtft_proj\images\背景图片22.png" effect_width="573" effect_height="380" />
+        <image id="8" url="d:\item\7_screen\code\serial_screen_demo\dachai_visualtft_proj\images\背景图片22.png" effect_width="1024" effect_height="600" />
+        <image id="9" url="d:\item\7_screen\code\serial_screen_demo\dachai_visualtft_proj\images\22.png" effect_width="168" effect_height="77" />
+        <image id="10" url="d:\item\7_screen\code\serial_screen_demo\dachai_visualtft_proj\images\22 - 副本.png" effect_width="168" effect_height="77" />
+    </images>
+    <waves />
+</Resource>
